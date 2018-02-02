@@ -29,6 +29,11 @@ Run `docker-install.sh` - this will install latest docker environment on your Ub
 Before running the container an image is needed with all dependencies installed. This will be done by `docker-build.sh` script, which should run usual build instructions.
 Docker itself uses `Dockerfile`.
 
+GnuPG version could be customized by setting `GPG_VERSION` build variable (default is 2.2.3), e.g.:
+```
+./docker-build.sh –build-arg GPG_VERSION=2.2.4
+```
+
 ### Running image
 To run the image it should be sufficient to use `docker-run.sh`. It will use the image built in previous step and mount to the container:
 - /dev/ directory
