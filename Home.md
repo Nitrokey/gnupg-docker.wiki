@@ -1,5 +1,8 @@
 # Welcome to the gpg-docker wiki!
 
+## Using for production
+Currently debug config is copied by default to the container (issue #2), making all communications with the smartcard logged (including secrets). Remove marked line in Dockerfile to avoid logging.
+
 ## Running
 
 To run GnuPG in docker container one needs to prepare the environment first. 
