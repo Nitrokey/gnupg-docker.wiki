@@ -20,6 +20,9 @@ Clean up unused Docker data  (use with caution):
 Ubuntu 16.04 is required to use this scripts set. Tested on 17.04 and 16.10.
 
 ### Installation
+
+**Note**: please check [latest Docker installation guide at its site](https://docs.docker.com/install/linux/docker-ce/debian/), and compare with the `docker-install.sh` script. Alternatively Ubuntu versions 18.04 and up allows to install Docker with Snap, using solely a one command: `sudo snap install docker`. Current version could be checked beforehand with `snap search docker`.
+
 Run `docker-install.sh` - this will install latest docker environment on your Ubuntu 16.04+. Please examine script beforehand to know what will it execute. The content is based on official guide available on Docker main site. Script will:
 1. Remove old packages and installations 
 2. Will install packages for downloading apt packages using https
