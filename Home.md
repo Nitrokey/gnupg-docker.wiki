@@ -44,3 +44,5 @@ GnuPG version could be customized by setting `GPG_VERSION` build variable (defau
 To run the image it should be sufficient to use `docker-run.sh`. It will use the image built in previous step and mount to the container:
 - /dev/ directory
 - current directory with content for execution (later container will use only image)
+
+Using `./docker-run-command.sh` will open a bash console within the container for further interaction.
